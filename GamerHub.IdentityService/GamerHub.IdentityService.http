@@ -1,6 +1,0 @@
-@GamerHub.IdentityService_HostAddress = http://localhost:5273
-
-GET {{GamerHub.IdentityService_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
